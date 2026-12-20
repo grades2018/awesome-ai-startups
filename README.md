@@ -1349,6 +1349,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Famnest](https://getfamnest.com) - Privacy-first family organizer app to manage schedules, health, bills, and more in one place.
 - [PromptPaste](https://getpromptpaste.com) - PromptPaste is a native Apple app that saves your AI prompts across Mac, iPhone, and iPad.
 - [Defter Notes 2.0.](https://apps.apple.com/app/defter-notes/id1570783518) - Defter Notes 2.0 is a complete redesign of Defter Notes for iPad, now on iPhone, iPad and M-chip Macs, with iCloud sync across your Apple.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [nudge](https://www.nudgetaskai.com) - nudge auto-schedules your entire week.
 - [ZenTrack](https://apps.apple.com/in/app/zentrack-habit-life-tracker/id6743366183) - Most productivity apps are either too complex or too limited.
 - [CapyPlan](https://capyplan.app) - I know, I know—the world probably doesn't need another daily planner.
